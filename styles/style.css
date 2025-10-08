@@ -1,0 +1,190 @@
+.form-control-dark {
+  border-color: var(--bs-gray);
+}
+.form-control-dark:focus {
+  border-color: #fff;
+  box-shadow: 0 0 0 .25rem rgba(255, 255, 255, .25);
+}
+
+.text-small {
+  font-size: 85%;
+}
+
+.dropdown-toggle:not(:focus) {
+  outline: 0;
+}
+
+
+body{
+
+  background:
+    linear-gradient(to bottom, transparent 65%, white 65%),
+    linear-gradient(90deg, #2046BB, #5724D1 );
+
+    min-height: 100vh;
+}
+
+
+/* Estilo base para todos os botões de destaque (Login e Primary) */
+.btn-lg {
+    /* Garante a transição suave */
+    transition: transform 0.2s ease-out, box-shadow 0.2s ease-out;
+}
+
+/* Efeito Hover para o botão primário (Azul) */
+.btn-primary:hover {
+    /* Adiciona um pequeno "levantamento" 
+       (pode precisar de uma cor ligeiramente mais clara no :hover para contraste) */
+    transform: translateY(-3px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+/* Efeito Hover para o botão secundário (Login) */
+.btn-light:hover {
+    /* Adiciona um pequeno "levantamento" */
+    transform: translateY(-2px);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+
+
+
+/* 1. Transição para todos os links de navegação */
+.navbar-nav .nav-link {
+    /* Adiciona uma transição suave de 0.3 segundos a todas as mudanças de CSS */
+    transition: all 0.3s ease-in-out;
+}
+
+/* 2. Efeito ao passar o mouse */
+.navbar-nav .nav-link:hover {
+    /* Mude a cor ao passar o mouse para a cor de destaque da sua marca ou um branco mais sólido */
+    color: #fff !important; 
+    /* Opcional: Adiciona um pequeno movimento */
+    transform: translateY(-2px);
+}
+
+
+@media (max-width: 767.98px) { /* Aplica-se a telas menores que 768px (mobile) */
+    #navcolor {
+        /* CORRIGIDO: Removido o ponto e vírgula duplicado no final do gradiente */
+        background: linear-gradient(90deg, #1A3A99, #441D99); 
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); 
+        padding-top: 0.5rem; 
+        padding-bottom: 0.5rem;
+    }
+
+    #navcolor .navbar-toggler-icon {
+        /* O ícone do hambúrguer está configurado corretamente para ser cinza claro (rgba(200,200,200, 1)) */
+        background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28200,200,200, 1%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e") !important;
+    }
+    #navcolor .navbar-toggler {
+        border-color: rgba(200, 200, 200, 1) !important; /* Mesma cor das barrinhas, cinza claro */
+        /* Ou, se preferir uma cor diferente para a borda: */
+        /* border-color: rgba(255, 255, 255, 0.5) !important; */ /* Borda branca mais suave */
+    }
+  }
+
+@media (min-width: 768px) {
+    .custom-gap-nav {
+        /* Define um grande espaço (gap) entre os itens flexíveis internos:
+           (Logo) | (Menu de Links) | (Botões)
+           Ajuste o valor (ex: 5rem) até que a distância esteja perfeita.
+        */
+        gap: 7.5rem !important; 
+    }
+}
+
+#cardtext{
+  font-size: 5rem;
+}
+
+#abrircontatxt{
+  font-size: 2rem;
+
+}
+
+
+#cellphone {
+    position: static; /* Volta ao fluxo normal do documento */
+    width: 80%;       /* Ocupa 80% do contêiner para não ficar muito grande */
+    height: auto;     /* Ajusta a altura automaticamente */
+    margin: 2rem auto; /* Centraliza a imagem no mobile */
+    z-index: auto;    /* Remove a sobreposição */
+    
+    /* Remove transformações que causariam desalinhamento no mobile */
+    transform: none; 
+}
+
+@media (max-width: 767.98px) {
+  .col-md-5 {
+    display: flex;
+    justify-content: center;  /* Centraliza horizontalmente */
+    align-items: center;      /* Centraliza verticalmente */
+    height: auto;            /* Ocupa altura total da tela */
+  }
+
+
+
+}
+/* --- REGRA PARA DESKTOP (Telas de 768px ou maiores) --- */
+/* Só aqui aplicamos o posicionamento absoluto e a sobreposição */
+@media (min-width: 768px) {
+    #cellphone {
+        position: absolute; 
+        
+        /* Posiciona no canto superior esquerdo */
+        left: 0; 
+        top: 0;
+        
+        /* Ajuste fino e z-index para sobreposição */
+        transform: translateY(-35%) translateX(40%); 
+        z-index: 10; 
+        
+        /* Define as dimensões fixas originais */
+        width: 296px; 
+        height: 519px; 
+        margin: 0; /* Remove margem automática */
+    }
+    #cellphone:hover {
+        /* Aumenta o tamanho da imagem levemente ao passar o mouse */
+        transform: scale(1.05) translateY(-35%) translateX(40%); 
+        /* Certifique-se de manter as transformações de posicionamento do mobile */
+    }
+
+
+}
+
+
+#infosec{
+  font-weight: bold;
+
+}
+
+#infotitle{
+  font-weight: bold;
+}
+
+.custom-spacing {
+    /* O valor 10rem é muito maior que o padrão de 3rem do Bootstrap 'py-5' */
+    padding-top: 8rem;
+
+}
+
+.info-section img {
+  width: 60px;
+  height: 55px;
+  object-fit: contain;
+}
+
+#mycard{
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+
+}
+
+.nav-link {
+    /* Aumenta o padding vertical (superior e inferior) para centralizar */
+    padding-top: 1.2rem !important;
+    padding-bottom: 1rem !important;
+    /* Use !important para garantir que sobrescreva o padding padrão do Bootstrap */
+}
